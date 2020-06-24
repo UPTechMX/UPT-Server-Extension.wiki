@@ -164,5 +164,6 @@ Classes used in this diagram:
 ## **ERD Database**
 
 All tables with st_, up_ and upt_ prefixes are new tables created on top of Oskari's database.
-![ERD Database](https://raw.githubusercontent.com/wiki/miguel-capsus/UPT-Server-Extension/UPT_DB.svg)
+
+![ERD Database](UPT_DB.svg)
 
