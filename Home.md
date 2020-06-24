@@ -159,3 +159,11 @@ Classes used in this diagram:
 Classes used in this diagram:
 
 - UPScenarioHandler
+
+---
+## **ERD Database**
+
+All tables with st_, up_ and upt_ prefixes are new tables created on top of Oskari's database.
+
+![ERD Database](UPT_DB.svg)
+
